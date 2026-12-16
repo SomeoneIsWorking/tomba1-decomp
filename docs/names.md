@@ -32,6 +32,7 @@ docs use it.
 | `decreaseObjectTimer` | `0x800505B0` | Tombi-Decomp | the same; port `dev_life_loss.h` calls it |
 | `playerHandleHazardContact` | `0x800FE970` (`x_shared`) | Tombi-Decomp | function entry with 7 in-image callers; port `dev_life_loss.h` |
 | `drawAreaModelList` | `0x8004DB3C` | Tombi-Decomp | port `AreaModelBlocks` (issue 0016); the list it walks, `areaModelDrawList` `0x800B00F8`, is Tombi-Decomp's `AREA_MODEL_DRAW_LIST` |
+| `cameraFollowPlayerX`, `CAMERA_SCROLL` (`cameraScroll`), `SECTION_CAMERA_BOUNDS` (`sectionCameraBounds`) | `0x8002A798`, `0x800A38B8`, `0x8007B680` | Tombi-Decomp | port `DevCameraLimit`; `initSectionCamera` `0x800246B0` loads the bounds into `cameraScroll` +0x2C |
 
 ## Not placed
 
