@@ -51,6 +51,7 @@ enterSectionMachine = 0x8001CF7C; // type:func the section's machine from sectio
 areaTransitionHandler = 0x8001CFCC; // type:func machine 7 - state 3 copies the destination to the current area and loads it
 doorTransition = 0x8002CFFC; // type:func writes the destination, stopBgm(1) on an area change, machine 7 state 0
 areaProjectionSetup = 0x8002D784; // type:func reasserts H = 0x220 per area
+linkAreaModelBlocks = 0x8002DA2C; // type:func clears areaModelDrawList and runs the area overlay's block hook from areaModelBlockHooks
 
 // Disc loader
 stopBgm = 0x80020C00; // type:func
@@ -107,6 +108,7 @@ drawProjectedFrame = 0x8004A300; // type:func the frame around the RTPS-projecte
 drawProjectedFrameShaded = 0x8004A6A0; // type:func the same, shaded by e+0x6B
 drawModelQuad = 0x8004AA70; // type:func four model corners at e+0xB4 through the scratch matrix
 drawScreenParts = 0x8004BAF0; // type:func plain parts around the entity's screen x/y, at its layer plus e+0x1A
+drawAreaModelList = 0x8004DB3C; // type:func draws each listed room-model block through the model drawer
 walk2dPool = 0x8004DD14; // type:func dispatches on e+0xA - 0 drawProjectedFrame, 1 drawScreenSprites, 2 drawPictureRows, 3 painted room, 4 overlay group
 drawScreenSprites = 0x8004DFA0; // type:func the entity's frame as raw sprites at (e+0x12, e+0x16)
 drawPictureRows = 0x8004E244; // type:func 0x12-byte rows from pictureLists[e+3] up to a 0x7FFF tpage
@@ -171,6 +173,7 @@ streamFiles = 0x800791A0; // CdlFILE per stream, 8 bytes each
 lastArea = 0x8007B290;
 sectionCounts = 0x8007B294; // u16 per area
 meshTintColours = 0x8007C160;
+areaModelBlockHooks = 0x8007C640; // per area, the overlay hook that lists the room model's blocks
 entity2dTypes = 0x8007D57C;
 spriteAngleY = 0x8007D988;
 spriteAngleX = 0x8007DB88;
@@ -225,6 +228,7 @@ shakeX = 0x800A38DC;
 paintedMapWidth = 0x800A39DC; // in 32-column blocks
 entity2dPool = 0x800A3D08; // ten 0x6C-byte slots
 player = 0x800A5398;
+areaModelDrawList = 0x800B00F8; // count at +3, room-model block pointers from +4, room for 0x58
 paintedMapBlocks = 0x800B0680;
 itemGaugeCounters = 0x800B07C8;
 packetPool = 0x800B3188; // two 0xC000 passes
