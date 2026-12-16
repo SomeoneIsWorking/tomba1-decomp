@@ -19,6 +19,44 @@ disc/SYSTEM/X00.BIN .. X19.BIN  DSPSUB.BIN  DSPSUB2.BIN  DSPSUB3.BIN  GOVER.BIN 
 
 Each config carries the file's SHA-1 and splat refuses a mismatch. The images are listed in `docs/overlays.md`.
 
+## Progress
+
+Counted by re-harness's `tools/decomp_progress.py` over the split: C is functions written in matched C, by count and by code bytes; named is functions the symbol map names; noted is functions a doc under `docs/` describes.
+
+<!-- progress -->
+| image | functions | C | C (bytes) | named | noted |
+|---|---:|---:|---:|---:|---:|
+| dspsub | 59 | 0.0 % | 0.0 % | 0.0 % | 0.0 % |
+| dspsub2 | 31 | 0.0 % | 0.0 % | 0.0 % | 12.9 % |
+| dspsub3 | 46 | 0.0 % | 0.0 % | 0.0 % | 0.0 % |
+| gover | 7 | 0.0 % | 0.0 % | 0.0 % | 14.3 % |
+| info | 52 | 0.0 % | 0.0 % | 3.8 % | 1.9 % |
+| info2 | 193 | 0.0 % | 0.0 % | 1.0 % | 0.5 % |
+| info3 | 53 | 0.0 % | 0.0 % | 0.0 % | 0.0 % |
+| optsub00 | 27 | 0.0 % | 0.0 % | 0.0 % | 18.5 % |
+| scus_942.36 | 1322 | 0.0 % | 0.0 % | 11.0 % | 7.6 % |
+| x00 | 603 | 0.0 % | 0.0 % | 0.3 % | 0.7 % |
+| x01 | 604 | 0.0 % | 0.0 % | 0.0 % | 0.7 % |
+| x02 | 365 | 0.0 % | 0.0 % | 0.0 % | 1.1 % |
+| x03 | 586 | 0.0 % | 0.0 % | 0.0 % | 0.7 % |
+| x04 | 565 | 0.0 % | 0.0 % | 0.5 % | 0.9 % |
+| x05 | 330 | 0.0 % | 0.0 % | 0.0 % | 1.2 % |
+| x06 | 399 | 0.0 % | 0.0 % | 0.0 % | 1.0 % |
+| x08 | 308 | 0.0 % | 0.0 % | 0.0 % | 1.3 % |
+| x09 | 508 | 0.0 % | 0.0 % | 0.0 % | 0.8 % |
+| x10 | 538 | 0.0 % | 0.0 % | 0.0 % | 0.7 % |
+| x11 | 355 | 0.0 % | 0.0 % | 0.0 % | 1.1 % |
+| x13 | 334 | 0.0 % | 0.0 % | 0.0 % | 1.2 % |
+| x14 | 494 | 0.0 % | 0.0 % | 0.0 % | 0.8 % |
+| x16 | 362 | 0.0 % | 0.0 % | 0.0 % | 1.1 % |
+| x17 | 352 | 0.0 % | 0.0 % | 0.0 % | 1.1 % |
+| x18 | 357 | 0.0 % | 0.0 % | 0.0 % | 1.1 % |
+| x19 | 308 | 0.0 % | 0.0 % | 0.0 % | 1.3 % |
+| **all** | **9158** | **0.0 %** | **0.0 %** | **1.7 %** | **2.0 %** |
+
+As of 2026-12-16.
+<!-- /progress -->
+
 ## Split
 
 ```
